@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Designer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#050505;
+color:white;
+font-family:Inter, sans-serif;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* NAV */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:30px 0;
+}
+
+.logo{
+font-family:Orbitron;
+font-size:20px;
+color:#b14cff;
+letter-spacing:2px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:#aaa;
+transition:.3s;
+}
+
+nav a:hover{
+color:#b14cff;
+}
+
+/* HERO */
+
+.hero{
+padding:120px 0;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+}
+
+.hero-text h1{
+font-size:60px;
+font-family:Orbitron;
+line-height:1.1;
+}
+
+.hero-text span{
+color:#b14cff;
+}
+
+.hero-text p{
+margin-top:20px;
+color:#aaa;
+max-width:500px;
+}
+
+.hero-btn{
+margin-top:30px;
+display:inline-block;
+padding:14px 28px;
+background:#b14cff;
+border-radius:8px;
+color:white;
+text-decoration:none;
+box-shadow:0 0 20px #b14cff55;
+transition:.3s;
+}
+
+.hero-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 0 30px #b14cff;
+}
+
+/* WORK SECTION */
+
+.work{
+padding:100px 0;
+}
+
+.section-title{
+font-size:34px;
+font-family:Orbitron;
+margin-bottom:40px;
+}
+
+/* BENTO GRID */
+
+.bento-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+grid-auto-rows:220px;
+gap:20px;
+}
+
+.project{
+background:#0e0e0e;
+border-radius:16px;
+padding:20px;
+display:flex;
+align-items:flex-end;
+transition:.3s;
+position:relative;
+overflow:hidden;
+}
+
+.project:hover{
+transform:translateY(-6px);
+box-shadow:0 0 20px #b14cff44;
+}
+
+.project.large{
+grid-column:span 2;
+grid-row:span 2;
+}
+
+.project.medium{
+grid-column:span 2;
+}
+
+.project.small{
+grid-column:span 1;
+}
+
+.project-title{
+font-size:18px;
+color:#ddd;
+}
+
+/* ABOUT */
+
+.about{
+padding:120px 0;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about h2{
+font-family:Orbitron;
+font-size:36px;
+}
+
+.about p{
+color:#aaa;
+margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+padding:50px 0;
+border-top:1px solid #111;
+margin-top:100px;
+}
+
+.footer-inner{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.socials{
+display:flex;
+gap:20px;
+}
+
+.socials a{
+color:#aaa;
+text-decoration:none;
+transition:.3s;
+}
+
+.socials a:hover{
+color:#b14cff;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.bento-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+<div class="logo">NEON.DSGN</div>
+
+<ul>
+<li><a href="#">Work</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Futuristic <span>Graphic Designer</span></h1>
+
+<p>
+Creating bold visual identities, digital experiences, and futuristic brand systems for modern companies.
+</p>
+
+<a class="hero-btn" href="#">View Work</a>
+</div>
+
+</section>
+
+<section class="work">
+
+<h2 class="section-title">Selected Work</h2>
+
+<div class="bento-grid">
+
+<div class="project large">
+<div class="project-title">Brand Identity</div>
+</div>
+
+<div class="project medium">
+<div class="project-title">Poster Design</div>
+</div>
+
+<div class="project small">
+<div class="project-title">UI Design</div>
+</div>
+
+<div class="project small">
+<div class="project-title">Logo System</div>
+</div>
+
+<div class="project medium">
+<div class="project-title">Motion Graphics</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<div>
+<h2>About Me</h2>
+
+<p>
+I'm a graphic designer focused on futuristic visuals, bold typography, and immersive digital design. I combine creative direction with modern design systems to craft unique brand experiences.
+</p>
+
+<p>
+My work blends technology, culture, and storytelling to create visuals that stand out in the digital world.
+</p>
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000" width="100%" style="border-radius:16px;">
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-inner">
+
+<div>© 2026 Neon Design</div>
+
+<div class="socials">
+<a href="#">Instagram</a>
+<a href="#">Dribbble</a>
+<a href="#">Behance</a>
+<a href="#">Twitter</a>
+</div>
+
+</div>
+
+</footer>
+
+</div>
+
+</body>
+</html>
